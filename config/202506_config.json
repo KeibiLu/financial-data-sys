@@ -1,0 +1,67 @@
+{
+  "targets": [
+    "510050",
+    "510300",
+    "510500",
+    "588000",
+    "588080",
+    "159901",
+    "159915",
+    "159919",
+    "159922",
+    "000016",
+    "000300",
+    "000852"
+  ],
+  "dates": [
+    "2025-06-02",
+    "2025-06-03",
+    "2025-06-04",
+    "2025-06-05",
+    "2025-06-06",
+    "2025-06-09",
+    "2025-06-10",
+    "2025-06-11",
+    "2025-06-12",
+    "2025-06-13",
+    "2025-06-16",
+    "2025-06-17",
+    "2025-06-18",
+    "2025-06-19",
+    "2025-06-20",
+    "2025-06-23",
+    "2025-06-24",
+    "2025-06-25",
+    "2025-06-26",
+    "2025-06-27"
+  ],
+  "expiry_months": [
+    "2025年6月",
+    "2025年7月",
+    "2025年9月",
+    "2025年12月"
+  ],
+  "crawler_settings": {
+    "save_raw_data": true,
+    "organize_by_date": true,
+    "organize_by_month": true,
+    "skip_data_processing": true,
+    "request_delay": 2,
+    "timeout": 30,
+    "anti_anti_crawler": {
+      "enabled": true,
+      "random_delay": true,
+      "min_delay": 1,
+      "max_delay": 5,
+      "batch_size": 50,
+      "batch_delay": 60,
+      "max_retries": 3,
+      "retry_delay": 10,
+      "rotate_user_agents": true
+    }
+  },
+  "output_settings": {
+    "save_format": "csv",
+    "include_summary": false
+  }
+}
